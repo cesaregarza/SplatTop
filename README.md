@@ -1,6 +1,6 @@
 # SplatTop
 
-A platform showcasing the Top 500 players in Splatoon 3, with historical rankings, analytics, and machine learning inference. SplatTop consists of:
+A platform that showcased the Top 500 players in Splatoon 3, with historical rankings, analytics, and machine learning inference. splat.top ran publicly from 2023 to 2026 and has closed; this repository keeps the code. SplatTop consists of:
   - A React frontend served by Nginx
   - A FastAPI backend running under Uvicorn (via Gunicorn)
   - Redis for caching, message brokering, and PubSub
@@ -15,7 +15,7 @@ Deployment is split across two repositories:
 - `SplatTop` builds and publishes application images
 - `GarzAICluster` owns Helm values, Argo CD applications, and encrypted production secrets
 
-Production runs on DigitalOcean Kubernetes and is applied from `GarzAICluster` via Argo CD. Local development can be done using Docker & kind or by running components individually.
+Production ran on DigitalOcean Kubernetes and was applied from `GarzAICluster` via Argo CD. Local development can be done using Docker & kind or by running components individually.
 
 ## Prerequisites
 
